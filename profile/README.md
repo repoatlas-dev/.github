@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/repoatlas-dev/RepoAtlas"><img src="https://img.shields.io/badge/Flagship-RepoAtlas-111111?style=for-the-badge&logo=github" alt="RepoAtlas" /></a>
   <a href="https://github.com/repoatlas-dev/RepoAtlas/releases/latest"><img src="https://img.shields.io/github/v/release/repoatlas-dev/RepoAtlas?style=for-the-badge&color=22C55E&label=Download%20v0.1.0" alt="Download" /></a>
-  <a href="https://github.com/repoatlas-dev/RepoAtlas/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://github.com/repoatlas-dev/RepoAtlas/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0%20(NO%20CLAUDE)-B91C1C?style=for-the-badge" alt="MITNC-1.0 License" /></a>
 </p>
 
 ---
